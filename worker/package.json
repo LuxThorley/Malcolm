@@ -13,6 +13,6 @@
   "license": "ISC",
   "description": "Malcolm AI Omni API Worker — Infinity Engine Ω.1.1-eternal",
   "devDependencies": {
-    "wrangler": "^4.106.0"
+    "wrangler": "^4.177.0"
   }
 }
